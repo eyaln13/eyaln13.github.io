@@ -5,3 +5,13 @@
 .intro {padding-block:clamp(2rem,4vw,3rem)}
 .portrait {align-self:start}
 @media(max-width:580px){.intro .lead,.background {margin:0}}
+.records{padding-top:2.5rem}
+.records h1{font-size:clamp(2.25rem,5vw,3.6rem)}
+.records nav{justify-content:flex-start;gap:.65rem 1.2rem}
+.records section{display:grid;grid-template-columns:18% 1fr;padding:2rem 0}
+.records ul{padding:0;margin:0;list-style:none;min-width:0}
+.records li{padding:1.15rem 0;border-top:1px solid var(--line);overflow-wrap:anywhere}
+.records li:first-child{padding-top:0;border:0}
+.records li p{margin:0;color:var(--muted);font-size:1rem}
+.records li p a{font-size:.9rem}
+@media(max-width:700px){.records section{display:block}header nav{gap:.6rem 1.1rem;justify-content:flex-start}}
