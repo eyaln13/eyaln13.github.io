@@ -22,3 +22,13 @@ header .cv:hover{background:var(--green);color:white;text-decoration:none}
 .records ol{margin:0;padding-inline-start:2.4rem;min-width:0}
 .records ol li::marker{color:var(--muted);font-size:1rem;font-variant-numeric:tabular-nums}
 .records ol li{padding-inline-start:.45rem}
+header [aria-current="page"]{text-decoration:underline}
+.group section{grid-template-columns:26% 1fr;gap:1.6rem}
+.group section>div{grid-column:2;min-width:0}
+.group h2{font-size:clamp(1.65rem,2.5vw,2rem)}
+.group h3{font-size:1.2rem;margin-bottom:1.1rem}
+.group li{display:flex;justify-content:space-between;gap:1rem}
+.group li a{font-weight:500;text-decoration:none}
+.group li a:hover{text-decoration:underline}
+.group small{color:var(--muted);font-size:.875rem;flex-shrink:0}
+@media(max-width:700px){.group section>div+div{margin-top:1.6rem}.group li p{font-size:.95rem}}
