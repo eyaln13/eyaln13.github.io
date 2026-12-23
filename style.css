@@ -73,3 +73,6 @@ body .topic small{color:var(--muted)}
  #contact>div{padding-top:.55rem}
 }
 @media(max-width:740px){#contact{grid-template-columns:1fr;gap:1.25rem}}
+
+.intro .lead a{ text-decoration-color:rgba(40,77,118,.35); text-underline-offset:3px }
+.intro .lead a:is(:hover,:focus-visible){ text-decoration-color:currentColor }
