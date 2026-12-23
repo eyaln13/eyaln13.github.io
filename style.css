@@ -35,7 +35,7 @@ header [aria-current="page"]{text-decoration:underline}
 .group section>div{grid-column:2;min-width:0}
 .group h2{font-size:clamp(1.65rem,2.5vw,2rem)}
 .group h3{font-size:1.2rem;margin-bottom:1.1rem}
-.group li{display:flex;justify-content:space-between;gap:1rem}
+.group li{padding-block:1rem;display:flex;justify-content:space-between;gap:1rem}
 .group li a{font-weight:500;text-decoration:none}
 .group li a:hover{text-decoration:underline}
 .group small{color:var(--muted);font-size:.875rem;flex-shrink:0}
